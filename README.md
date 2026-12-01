@@ -1,38 +1,27 @@
-# Personal Budget Tracker
+# State Sales Tax Calculator
 
-**Course:** Python Data Programming  
-**Final project:** Personal Budget Tracker
+**Course:** Programming Fundamentals  
+**Final project:** State Sales Tax Calculator
 
-A menu-driven Python program for recording expenses and tracking spending against a fixed monthly budget. It stores entries locally in SQLite and lets you view, add, and delete expenses. Budget messages show whether the total is below, near, or above the limit.
+A browser-based calculator that estimates sales tax based on a selected U.S. state and an entered purchase amount. It displays the tax rate, estimated sales tax, and total cost. The page also has light/dark mode and basic input validation.
 
 ## How to run
 
-Requires **Python 3** (no third-party packages).
+Open `index.html` in a web browser. No installation or additional dependencies are needed.
 
-1. Download or clone this repository.
-2. Open a terminal in the project folder.
-3. Run:
+1. Select a state.
+2. Enter the purchase amount.
+3. Click **Calculate Total** to view the result.
+4. Use **Clear Form** to reset or **Toggle Dark Mode** to change the appearance.
 
-   ```bash
-   python ui.py
-   ```
+## Files
 
-   On systems that use `python3` instead, run `python3 ui.py`.
-
-4. Follow the numbered menu. The database file `expenses.sqlite` is created automatically the first time an expense-related action opens the database.
-
-## Project files
-
-- `ui.py` — text menu and user input
-- `business.py` — expense totals, input conversion, and budget-status logic
-- `db.py` — SQLite connection, table setup, and expense queries
+- `index.html` — calculator page and form
+- `style.css` — visual styling, including dark mode
+- `script.js` — state tax-rate table, calculation logic, input checks, and interface behavior
 
 ## Skills demonstrated
 
-Python modules and functions, loops, conditional logic, list processing, formatting, exception handling, and SQLite database operations using parameterized queries.
+HTML and CSS, JavaScript functions, conditional logic, event handling, basic form validation, and dynamically updating page content.
 
-## Notes
-
-- The budget limit is **$500.00**, set by `BUDGET_LIMIT` in `business.py`.
-- The budget total is calculated from all records currently in the local database; the program does not separately filter by calendar month.
-- `expenses.sqlite` is a local data file and is intentionally not published in this repository. The app creates a new database automatically when run.
+> **Note:** The state tax rates are hard-coded values from the original course project; they are not automatically updated and may be out of date. The calculator excludes local sales taxes and is intended as an educational demonstration, not for actual tax determinations.
